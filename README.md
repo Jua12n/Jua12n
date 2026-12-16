@@ -21,8 +21,8 @@ Currently focused on **productionizing AI** within software engineering and busi
   Multi-tenant **React / TypeScript** platform that turns natural-language test intent into reviewable **Playwright** test suites with screenshots and assertion logs, extended with a **Node.js CLI** for independent agent-to-agent messaging.
 * **[Extract by Tynkr — High-Volume OCR & Data Extraction](https://extract.tynkr.co/en/)**  
   Built a multi-tenant platform that uses AI to classify PDFs and images, extract structured data, and flag fields for review before export to Excel, JSON, or Markdown. The platform supports resumable uploads to **Azure Blob Storage**, tracks jobs in **PostgreSQL**, and provides real-time progress updates for each tenant. In a pilot, the queue-based **GPU-accelerated OCR** pipeline processed **4,000+ documents per day** (about 16,000 pages), including files with complex tables and charts.
-* **[Margen — iOS Voice Expense App & Subscription Backend](https://margen.tynkr.co/en/)**  
-  Native **Swift** iOS app that parses multi-item voice notes into structured, editable expense entries with mandatory human-in-the-loop review before persistence, backed by **Python** HTTP regression suites testing **Supabase Edge** endpoints and **StoreKit** receipt validation.
+* **[Margen — Voice-First Expense Tracking for iOS](https://margen.tynkr.co/en/)**  
+  Built a native iOS app in **Swift** that turns a single voice note into multiple expense entries, each with a description, amount, and category. Users can also scan receipts or import card statements, then review and edit each transaction before saving. Integrated **StoreKit** with **Supabase Edge Functions** to manage subscriptions and wrote **Python** regression tests for the backend APIs and App Store receipt validation.
 * **[Jev Dungeon Runner — Deterministic LLM Guardrail Demo](https://github.com/Jua12n/jev-dungeon-runner)**  
   Public **TypeScript / Phaser** simulation constraining LLM inference to single legal actions per turn via deterministic rule validation and automatic local-logic fallback during inference outages.
 

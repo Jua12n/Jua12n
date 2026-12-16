@@ -21,7 +21,9 @@ Currently focused on **productionizing AI** within software engineering and busi
   Multi-tenant **React / TypeScript** platform that turns natural-language test intent into reviewable **Playwright** test suites with screenshots and assertion logs, extended with a **Node.js CLI** for independent agent-to-agent messaging.
 * **[OCR Web — High-Volume PDF & AI OCR Pipeline]**  
   Multi-tenant batch ingestion pipeline built with resumable **Azure Blob Storage** uploads, **PostgreSQL** job metadata, real-time tenant-isolated progress tracking, and a queue-driven GPU OCR pilot processing **4,000+ documents/day (~16,000 pages)** including complex tables and charts.
-* **[Margen — iOS Voice Expense App & Subscription Backend](https://margen.tynkr.co)**  
+* **[Extract by Tynkr — Document Data Extraction](https://extract.tynkr.co/en/)**  
+  Uses **OCR and AI** to classify batches of PDFs and images, extract structured data, and flag fields for review before export to **Excel, JSON, or Markdown**.
+* **[Margen — iOS Voice Expense App & Subscription Backend](https://margen.tynkr.co/en/)**  
   Native **Swift** iOS app that parses multi-item voice notes into structured, editable expense entries with mandatory human-in-the-loop review before persistence, backed by **Python** HTTP regression suites testing **Supabase Edge** endpoints and **StoreKit** receipt validation.
 * **[Jev Dungeon Runner — Deterministic LLM Guardrail Demo](https://github.com/Jua12n/jev-dungeon-runner)**  
   Public **TypeScript / Phaser** simulation constraining LLM inference to single legal actions per turn via deterministic rule validation and automatic local-logic fallback during inference outages.
